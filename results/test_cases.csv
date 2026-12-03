@@ -1,0 +1,15 @@
+﻿№,Приклад,Очікуваний результат,Результат системи,Оцінка
+1,"Точний збіг ніка: Steam «Kyrylo_UA», in_game=1",auto → 101,auto → 101 (score 1.0),коректно
+2,"Тег клану + регістр: Steam «nakedbob», in_game=1",auto → 102,auto → 102 (score 1.0),коректно
+3,"Нік змінено, старий у історії: Steam «FrostByte», in_game=1",auto → 103,auto → 103 (score 1.0),коректно
+4,"Два гравці з однаковим ніком: Steam «Shadow», in_game=1","human, 105 серед кандидатів","human [105, 104, 940] (score 0.745)",коректно
+5,"Гравця немає, тезка; Steam: не в грі: Steam «Ghost», in_game=0",не auto (гравця немає),not_found (score 0.0),коректно
+6,"Leet-заміна: Steam «Viper», in_game=1",auto → 107,auto → 107 (score 1.0),коректно
+7,"Тезка прив'язаний до іншого SteamID: Steam «Bear», in_game=1",not_found,not_found (score 0.0),коректно
+8,"Приватний профіль, точний нік: Steam «Hawk228», in_game=-1","human, 109 серед кандидатів","human [109, 912, 954] (score 1.0)",коректно
+9,"Кирилична «Ѕ» у ніку на сервері: Steam «Shadow», in_game=1",знайти 110 (auto або human),"human [110, 910, 940] (score 1.0)",коректно
+10,"Нік змінено, історія недоступна: Steam «FrostByte», in_game=1",знайти 111 (auto або human),not_found (score 0.0),помилка
+11,"Гравця немає, тезка в грі з подібним графіком: Steam «Ghost», in_game=1",не auto (гравця немає),auto → 112 (score 1.0),помилка
+12,"Max228 і Max на одному сервері: Steam «Max228», in_game=1",auto → 113,auto → 113 (score 1.0),коректно
+13,"Гравця немає, схожий нік Viper_pl у грі: Steam «Viper», in_game=1",не auto (гравця немає),"human [115, 907, 933] (score 0.943)",коректно
+14,"Steam-статус відстає (in_game=0), гравець на сервері: Steam «Kyrylo_UA», in_game=0",auto → 116,"human [116, 919, 936] (score 1.0)",помилка
